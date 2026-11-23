@@ -47,20 +47,16 @@ layout: null
 
 <h1>Publications</h1>
 
-<h2>Working Papers</h2>
-<ul class="pub-list">
-    <li class="pub-item">
-        <span class="status-tag tag-rr">Accepted</span>
-        <strong>Yang, G. X.</strong> "Foundational vs. Functional: Competing Logics of Digital Sovereignty." by<span class="venue">International Affairs</span>.
-    </li>
-</ul>
-
-
 <h2>Peer-Reviewed Articles & Book Chapters</h2>
 <ul class="pub-list">
     <li class="pub-item">
+        <span class="status-tag tag-rr">Published</span>
+        <strong>Yang, G. X.</strong> (2026). "Foundational vs. Functional: Competing Logics of Digital Sovereignty." in <span class="venue">International Affairs</span>. Oxford University Press. 
+        <a href="https://academic.oup.com/ia/article/102/6/2149/9015871" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+    </li>
+    <li class="pub-item">
         <span class="status-tag">Published</span>
-        <strong>Yang, G. X.</strong> (2025). "Geopolitics, Knowledge Production, and the Chilling Effect." In <span class="venue">Legal and Ethical Issues of Chilling Effect</span>. Springer Nature Switzerland. 
+        <strong>Yang, G. X.</strong> (2026). "Geopolitics, Knowledge Production, and the Chilling Effect." In <span class="venue">Legal and Ethical Issues of Chilling Effect</span>. Springer Nature Switzerland. 
         <a href="https://drive.google.com/file/d/1Uk_Q2bMm_xWov8t7Gk0BsK8cO0NNiR_I/view?usp=drive_link" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
     </li>
     <li class="pub-item">
