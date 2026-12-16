@@ -1,10 +1,14 @@
 ---
 layout: null
 ---
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Academic service and professional experience of Grace X. Yang.">
-    <title>Service & Experience | Grace X. Yang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Academic service, leadership, and policy/industry experience of Grace X. Yang.">
+    <link rel="canonical" href="https://gracexyang.github.io/career/service.html">
+    <title>Service &amp; Experience | Grace X. Yang</title>
     <style>
         /* 保持极简高密度字体设置 */
         body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; line-height: 1.6; color: #333; max-width: 860px; margin: 0 auto; padding: 50px 30px; background-color: #fff; }
@@ -18,15 +22,21 @@ layout: null
         h1 { margin: 0 0 20px 0; font-size: 2.2em; font-weight: 700; color: #111; letter-spacing: -0.5px; }
         h2 { font-size: 1.3em; color: #111; border-bottom: 2px solid #333; padding-bottom: 5px; margin-top: 40px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px; }
 
-        /* 高密度列表 (仿 Yang Yan 风格) */
+        /* 高密度列表 */
         .dense-list { list-style: none; padding: 0; margin: 0; font-size: 0.95em; color: #333; }
-        .dense-list li { margin-bottom: 15px; padding-left: 20px; text-indent: -20px; }
+        .dense-list li { position: relative; margin-bottom: 16px; padding-left: 20px; padding-right: 115px; text-indent: -20px; }
         .dense-list strong { color: #111; font-weight: 600; }
         .dense-list em { color: #444; }
         
         /* 角色与机构高亮 */
         .role-title { color: #0056b3; font-weight: 600; }
-        .date-right { float: right; color: #666; font-weight: 600; font-size: 0.9em; margin-top: 2px; }
+        .date-right { position: absolute; right: 0; top: 2px; text-indent: 0; color: #666; font-weight: 600; font-size: 0.9em; white-space: nowrap; }
+        .exp-desc { display: block; text-indent: 0; padding-left: 0; font-size: 0.9em; color: #555; margin-top: 4px; }
+
+        @media (max-width: 600px) {
+            .dense-list li { padding-right: 0; }
+            .date-right { position: static; display: block; margin-top: 2px; font-size: 0.85em; }
+        }
     </style>
 </head>
 <body>
@@ -36,60 +46,70 @@ layout: null
     <a href="research.html">Research</a>
     <a href="publications.html">Publications</a>
     <a href="talks.html">Talks</a>
-    <a href="service.html">Service & Exp</a>
+    <a href="service.html">Service &amp; Exp</a>
 </div>
 
-<h1>Service & Experience</h1>
+<h1>Service &amp; Experience</h1>
 
-<h2>Academic Service</h2>
+<h2>Academic Service &amp; Leadership</h2>
 <ul class="dense-list">
     <li>
-        <span class="role-title">Keynote Speaker</span>, 20th anniversary of EuroSSIG <span class="date-right">Aug 2026</span>
+        <span class="date-right">Aug 2026</span>
+        <span class="role-title">Keynote Speaker</span>, 20th Anniversary of the European Summer School on Internet Governance (EuroSSIG).
     </li>
     <li>
-        <span class="role-title">Guest Lecturer</span>, "Geopoliticas of Digital Sovereignty", Swing Internet Governance School, Bruge, United Nations University, Beilgium <span class="date-right">April 2026</span>
+        <span class="date-right">Apr 2026</span>
+        <span class="role-title">Guest Lecturer</span>, "The Geopolitics of Digital Sovereignty", School on Internet Governance (SWING), United Nations University (UNU-CRIS), Bruges, Belgium.
     </li>
     <li>
-        <span class="role-title">Invited Reviewer</span>, <em>The Journal of Current Chinese Affairs</em> (Sage). <span class="date-right">2025 – Present</span>
+        <span class="date-right">2025 – Present</span>
+        <span class="role-title">Invited Peer Reviewer</span>, <em>Journal of Current Chinese Affairs</em> (SAGE).
     </li>
     <li>
-        <span class="role-title">Session Convener</span>, "Digital Sovereignty", Critical Infrastructure Lab Retreat. <span class="date-right">Jul 2025</span>
+        <span class="date-right">Jul 2025</span>
+        <span class="role-title">Session Convener</span>, "Digital Sovereignty", Critical Infrastructure Lab Retreat.
     </li>
     <li>
-        <span class="role-title">Panel Discussant</span>, IPSA World Congress, Seoul, South Korea. <span class="date-right">Jul 2025</span>
+        <span class="date-right">Jul 2025</span>
+        <span class="role-title">Panel Discussant</span>, International Political Science Association (IPSA) World Congress, Seoul, South Korea.
     </li>
     <li>
         <span class="date-right">2024 – Present</span>
-        <span class="role-title">Founder & Principal Investigator</span>, Computational Lab of Digital Geopolitics (CLDG).
+        <span class="role-title">Founder &amp; Principal Investigator</span>, Computational Lab of Digital Geopolitics (CLDG), Berlin.
     </li>
     <li>
-        <span class="role-title">Co-founder & Core Organizer</span>, Wenshe Academic Community (Humanity and Social Science Community of PhD Candidates). <span class="date-right">2021 – Present</span>
+        <span class="date-right">2021 – Present</span>
+        <span class="role-title">Co-Founder &amp; Core Organizer</span>, Wenshe Academic Community (Interdisciplinary Network of Humanities and Social Science Doctoral Researchers).
     </li>
 </ul>
 
-
-<h2>Professional & Policy Experience</h2>
+<h2>Policy, Media &amp; Industry Experience</h2>
 <ul class="dense-list">
     <li>
-        <span class="role-title">Strategic Consultant (Risk & Insight Analysis)</span>, <em>Kudos Research & Zigarren Herzog</em>, Berlin, Germany. <span class="date-right">2016 – 2024</span><br>
-        <span style="display:block; text-indent: 0; padding-left: 20px; font-size: 0.9em; color: #555; margin-top: 4px;">Provided risk assessment and localized digital strategies for multinational enterprises navigating the Chinese market.</span>
+        <span class="date-right">2016 – 2024</span>
+        <span class="role-title">Independent Strategy &amp; Risk Consultant</span>, Berlin, Germany.
+        <span class="exp-desc">Advised European enterprises on geopolitical risk assessment, cross-border digital ecosystems, and market entry strategies in China.</span>
     </li>
     <li>
-        <span class="role-title">Digital Strategy Lead & Project Manager</span>, <em>Onion Global</em>. <span class="date-right">2017 – 2022</span><br>
-        <span style="display:block; text-indent: 0; padding-left: 20px; font-size: 0.9em; color: #555; margin-top: 4px;">Directed data-driven marketing campaigns and managed a cross-border digital network of 500+ content creators.</span>
+        <span class="date-right">2017 – 2022</span>
+        <span class="role-title">Digital Strategy Lead &amp; Partner</span>, <em>Onion Global</em>.
+        <span class="exp-desc">Directed data-driven digital strategy and cross-border platform operations across international consumer markets.</span>
     </li>
     <li>
-        <span class="role-title">Foreign Correspondent</span>, <em>European Times</em>, Rome, Italy. <span class="date-right">2015 – 2016</span><br>
-        <span style="display:block; text-indent: 0; padding-left: 20px; font-size: 0.9em; color: #555; margin-top: 4px;">Reported on EU-China socioeconomic dynamics, synthesizing multilingual data for cross-regional policy audiences.</span>
+        <span class="date-right">2015 – 2016</span>
+        <span class="role-title">Foreign Correspondent</span>, <em>European Times</em>, Rome, Italy.
+        <span class="exp-desc">Reported on EU–China socioeconomic dynamics, synthesizing multilingual policy and market developments for cross-regional audiences.</span>
     </li>
     <li>
-        <span class="role-title">International Affairs Curator & Digital Editor</span>, <em>China Foundation for International Studies (CFIS) & Sohu.com</em>. <span class="date-right">2009 – 2014</span><br>
-        <span style="display:block; text-indent: 0; padding-left: 20px; font-size: 0.9em; color: #555; margin-top: 4px;">Managed digital public diplomacy narratives and global governance discourse for a state-level think tank.</span>
+        <span class="date-right">2009 – 2014</span>
+        <span class="role-title">International Affairs Curator &amp; Digital Editor</span>, <em>China Foundation for International Studies (CFIS) &amp; Sohu.com</em>, Beijing.
+        <span class="exp-desc">Curated international affairs analysis and global governance coverage for a foreign policy research foundation and major digital news portal.</span>
     </li>
 </ul>
 
 <p style="margin-top: 60px; color: #999; font-size: 0.8em; text-align: center; border-top: 1px solid #eee; padding-top: 20px;">
-    &copy; 2026 Grace X. Yang. Last Updated: March 2026.
+    &copy; 2026 Grace X. Yang. Last Updated: December 2026.
 </p>
 
 </body>
+</html>
