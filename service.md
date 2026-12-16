@@ -6,7 +6,7 @@ layout: null
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Academic service, leadership, and policy/industry experience of Grace X. Yang.">
-    <link rel="canonical" href="https://gracexyang.github.io/career/service.html">
+    <link rel="canonical" href="https://gracexyang.github.io/service.html">
     <title>Service &amp; Experience | Grace X. Yang</title>
     <style>
         /* 保持极简高密度字体设置 */
