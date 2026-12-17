@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Openness Paradox: Open-Source AI and Cyber Sovereignty | Research Brief</title>
-  <meta name="description" content="Structured research brief analyzing how China strategically repurposes open-source/open-weight AI across physical, logical, application, and societal layers to reinforce cyber sovereignty, advance technological self-reliance, and compete asymmetrically in the Global South.">
+  <title>The Openness Paradox: Open-Source / Open-Weight AI, AI Sovereignty &amp; the Global South | Research Brief</title>
+  <meta name="description" content="Structured research brief summarizing Grace X. Yang (2025) on how China repurposes open-source and open-weight AI across physical, logical, application, and societal layers to advance cyber and AI sovereignty and expand options for developing countries across the Global South.">
   <link rel="canonical" href="https://gracexyang.github.io/briefs/open-source-ai-cyber-sovereignty.html">
 
   <!-- Highwire Press Academic Citation Metadata -->
@@ -58,13 +58,23 @@
     "sameAs": "https://doi.org/10.1177/29768640251376497",
     "inLanguage": "en",
     "keywords": [
+      "open-weight AI",
       "open-source AI",
+      "AI sovereignty",
+      "sovereign AI",
       "cyber sovereignty",
       "DeepSeek",
       "China AI strategy",
       "asymmetric competition",
       "Global South",
+      "developing countries",
       "digital governance"
+    ],
+    "about": [
+      { "@type": "Thing", "name": "AI sovereignty" },
+      { "@type": "Thing", "name": "Open-weight artificial intelligence" },
+      { "@type": "Thing", "name": "Cyber sovereignty" },
+      { "@type": "Thing", "name": "Global South" }
     ],
     "funding": {
       "@type": "Grant",
@@ -74,7 +84,7 @@
         "name": "Ministero dell'Istruzione, dell'Università e della Ricerca"
       }
     },
-    "description": "An analysis of China's open-source artificial intelligence strategy through a four-layer cyber sovereignty framework (physical, logical, application, and societal), showing how openness is repurposed to achieve technological self-reliance, maintain domestic regulatory control, and counter U.S. tech dominance in the Global South."
+    "description": "An analysis of China's open-source (more precisely, open-weight) artificial intelligence strategy through a four-layer cyber and AI sovereignty framework (physical, logical, application, and societal), showing how openness is repurposed to support technological self-reliance, maintain domestic regulatory jurisdiction, and reshape asymmetric competition and sovereign AI pathways across developing countries in the Global South."
   }
   </script>
 
@@ -114,10 +124,24 @@
       color: var(--muted);
       border-left: 3px solid var(--border);
       padding-left: 14px;
-      margin-bottom: 32px;
+      margin-bottom: 20px;
     }
     .meta a { color: var(--link); text-decoration: none; }
     .meta a:hover { text-decoration: underline; }
+    .note-box {
+      background: var(--subtle);
+      border-left: 3px solid var(--link);
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      color: var(--text);
+      margin: 0 0 28px;
+    }
+    .post-pub-note {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
     h2 {
       font-size: 1.25rem;
       margin: 36px 0 12px;
@@ -178,12 +202,16 @@
       <strong>Official DOI:</strong> <a href="https://doi.org/10.1177/29768640251376497" target="_blank" rel="noopener">https://doi.org/10.1177/29768640251376497</a>
     </div>
 
+    <div class="note-box">
+      <strong>Terminological Note (Updated December 2026):</strong> Following the published article title and policy usage in 2025, this brief retains the term <em>open-source AI</em> when referring to the original commentary and underlying software frameworks (e.g., PyTorch, TensorFlow, PaddlePaddle, MindSpore). For frontier models such as DeepSeek that release weights and architectures for local deployment without full training datasets or pipelines, contemporary technical usage more precisely favors <strong>open-weight AI</strong>.
+    </div>
+
     <h2>Core Argument: How does China reconcile open-source AI with cyber sovereignty?</h2>
-    <p>In her 2025 commentary in <em>Dialogues on Digital Society</em>, Grace X. Yang examines why China—long associated with strict domestic information controls and the Great Firewall—has emerged as a prominent global proponent of open-source artificial intelligence, exemplified by the rapid global impact of DeepSeek. While open-source ideals of transparency and decentralization appear contradictory to Beijing's state-centric <strong>cyber sovereignty</strong> doctrine, Yang argues that this contradiction is only superficial.</p>
-    <p>Anchored in state-driven industrial planning dating back to the 2017 <em>Next Generation Artificial Intelligence Development Plan</em>, open-source AI is strategically repurposed as a tactical instrument to achieve full-stack technological self-reliance, keep data and algorithmic governance under domestic jurisdiction, counter United States semiconductor and software dominance through asymmetric competition, and diffuse Chinese technical standards across the Global South.</p>
+    <p>In her 2025 commentary in <em>Dialogues on Digital Society</em>, Grace X. Yang examines why China—long associated with strict domestic information controls and the Great Firewall—has emerged as a prominent global proponent of open-source artificial intelligence (more precisely, open-weight models), exemplified by the rapid global impact of DeepSeek. While open-source ideals of transparency and decentralization appear contradictory to Beijing's state-centric <strong>cyber sovereignty</strong> doctrine, Yang argues that this contradiction is only superficial.</p>
+    <p>Anchored in state-driven industrial planning dating back to the 2017 <em>Next Generation Artificial Intelligence Development Plan</em>, open-source and open-weight AI is strategically repurposed as a tactical instrument to achieve full-stack technological self-reliance, keep data and algorithmic governance under domestic jurisdiction, counter United States semiconductor and software dominance through asymmetric competition, and diffuse Chinese technical standards across the Global South.</p>
 
     <h2>Four-Layer Framework: How is China's open-source AI strategy deployed?</h2>
-    <p>Drawing on a four-layer conceptualization of cyber sovereignty (physical, logical, application, and societal layers), Yang demonstrates how open-source AI reinforces state control across every tier of the technological stack:</p>
+    <p>Drawing on a four-layer conceptualization of cyber sovereignty (physical, logical, application, and societal layers), Yang demonstrates how open-source frameworks and open-weight models reinforce state control across every tier of the technological stack:</p>
 
     <table>
       <thead>
@@ -202,12 +230,12 @@
         <tr>
           <td><strong>2. Logical Layer</strong><br>(Frameworks &amp; Standards)</td>
           <td>Reduce structural reliance on U.S.-controlled AI software stacks and code repositories.</td>
-          <td>Mitigates decoupling risks tied to dependence on PyTorch, TensorFlow, GitHub, and Hugging Face by using popular open-source models to incentivize developer migration toward domestic frameworks like Baidu's PaddlePaddle and Huawei's MindSpore.</td>
+          <td>Mitigates decoupling risks tied to dependence on PyTorch, TensorFlow, GitHub, and Hugging Face by using popular open-weight models to incentivize developer migration toward domestic open-source frameworks like Baidu's PaddlePaddle and Huawei's MindSpore.</td>
         </tr>
         <tr>
           <td><strong>3. Application Layer</strong><br>(Data Flows &amp; Compliance)</td>
           <td>Ensure data localization, provenance control, and domestic regulatory compliance.</td>
-          <td>Under China's Data Security Law (2021), Personal Information Protection Law (2021), and 2023 Interim Measures for Generative AI (Articles 7 &amp; 11), open-source models allow local on-premise deployment on internal servers—eliminating cross-border data exposure linked to foreign proprietary APIs.</td>
+          <td>Under China's Data Security Law (2021), Personal Information Protection Law (2021), and 2023 Interim Measures for Generative AI (Articles 7 &amp; 11), open-weight models allow local on-premise deployment on internal servers—reducing cross-border data exposure linked to foreign proprietary APIs.</td>
         </tr>
         <tr>
           <td><strong>4. Societal Layer</strong><br>(Content &amp; Ideological Control)</td>
@@ -218,7 +246,7 @@
     </table>
 
     <h2>How does open-source AI function as asymmetric competition and soft power?</h2>
-    <p>Internationally, Yang frames China's open-source AI push as a deliberate strategy of <strong>asymmetric competition</strong> designed to erode the first-mover advantages of U.S. proprietary leaders such as OpenAI and Google. Rather than matching capital-intensive proprietary infrastructure head-on, releasing high-performing models at low cost accelerates global developer adoption while shifting competitive pressure onto Western proprietary business models.</p>
+    <p>Internationally, Yang frames China's open-source/open-weight AI push as a deliberate strategy of <strong>asymmetric competition</strong> designed to erode the first-mover advantages of U.S. proprietary leaders such as OpenAI and Google. Rather than matching capital-intensive proprietary infrastructure head-on, releasing high-performing models at low cost accelerates global developer adoption while shifting competitive pressure onto Western proprietary business models.</p>
     <ul>
       <li><strong>Narrative of "AI Democratization" (AI平民化/普惠化):</strong> Beijing frames low-cost, open-weight models as a public good for developing countries unable to afford expensive Western API subscriptions, positioning itself as a partner to the Global South.</li>
       <li><strong>Multilateral Institutionalization:</strong> Diplomatic platforms such as the <strong>SCO AI Cooperation Center</strong> and the <strong>China-BRICS AI Development and Cooperation Center</strong> promote non-Western standards and coalition-building around AI development.</li>
@@ -227,6 +255,16 @@
 
     <h2>What limits the global credibility of this open-source model?</h2>
     <p>Yang concludes that China's open-source AI strategy marks an evolution from defensive domestic information control toward proactive international standard-setting. Yet this "openness paradox" faces an enduring legitimacy dilemma: whether an AI ecosystem rooted in domestic surveillance, strict censorship, and ideological filtering can sustain long-term international trust as a credible global standard of openness.</p>
+
+    <h2>Extending the Framework: AI Sovereignty and the Global South</h2>
+    <p class="post-pub-note">Post-publication analytical note (not part of the original 2025 text):</p>
+    <p>Viewed alongside debates emerging in 2025–2026, the four-layer framework outlined above directly anticipates what policymakers and scholars increasingly term <strong>AI sovereignty</strong> (or <strong>sovereign AI</strong>)—the capacity of states and domestic institutions to govern, host, and adapt AI systems within their own infrastructural, legal, and linguistic boundaries.</p>
+    <p>For many <strong>developing countries</strong> across the <strong>Global South</strong>, the appeal of Chinese <strong>open-weight AI</strong> models is typically shaped as much by demand-side pragmatism as by China's supply-side outreach:</p>
+    <ul>
+      <li><strong>Cost and Compute Constraints:</strong> Open-weight architectures lower recurring foreign API expenditures and allow resource-constrained ministries, universities, and startups to run smaller or distilled models on localized infrastructure.</li>
+      <li><strong>Localization and Linguistic Fit:</strong> Local fine-tuning lets developing economies adapt models to domestic languages, public-service workflows, and sector-specific regulatory needs rather than relying solely on externally hosted, general-purpose systems.</li>
+      <li><strong>Diversification Against Vendor Lock-in:</strong> Treating open-weight models as a flexible infrastructure layer gives middle and developing powers leverage to hedge dependence on a narrow set of proprietary platforms—though hardware supply chains, cloud infrastructure, and maintenance ecosystems continue to constrain full strategic autonomy.</li>
+    </ul>
 
     <h2>How to Cite the Published Article</h2>
     <div class="citation-box">
@@ -247,7 +285,7 @@
 }</code></pre>
 
     <footer>
-      Independent author-prepared research summary and bibliographic reference page. For the authoritative open-access publication, consult <a href="https://doi.org/10.1177/29768640251376497" target="_blank" rel="noopener">DOI: 10.1177/29768640251376497</a>. Research supported by the Ministero dell'Istruzione, dell'Università e della Ricerca (Grant No. PRIN 2022KTTSBC) and Freie Universität Berlin.
+      Independent author-prepared research summary and bibliographic reference page. For the authoritative open-access publication, consult <a href="https://doi.org/10.1177/29768640251376497" target="_blank" rel="noopener">DOI: 10.1177/29768640251376497</a>. Research supported by the Ministero dell'Istruzione, dell'Università e della Ricerca (Grant No. PRIN 2022KTTSBC) and Freie Universität Berlin. Brief annotations and terminological notes updated December 2026.
     </footer>
   </article>
 </body>
