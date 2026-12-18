@@ -113,9 +113,7 @@ layout: null
 
 
 <h2>Conference Presentations</h2>
-<p style="font-size: 0.92em; color: #555; margin-bottom: 20px;">
-    Selected conference presentations grouped by research theme (2020–2026). For individual paper titles and full details, please see my <a href="cv.pdf" target="_blank">CV</a>.
-</p>
+<p style="font-size: 0.92em; color: #555; margin-bottom: 20px;"></p>
 
 <ul class="talk-list" style="line-height: 1.8;">
     <li style="margin-bottom: 12px;">
