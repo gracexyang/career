@@ -69,7 +69,7 @@ layout: null
         <li><span class="status-tag">Published</span> Book Chapter: "Geopolitics, Knowledge Production, and the Chilling Effect" (<span class="venue">Legal and Ethical Issues of Chilling Effect</span>, Springer International Publishing, 2026).</li>
         <li><span class="status-tag">Published</span> Book Chapter: "Sino-Russian Cybersecurity Cooperation in a Multipolar World Order" (<span class="venue">Routledge Handbook of China's Belt and Road Initiative in Eurasia</span>, 2025).</li>
         <li><span class="status-tag">Published</span> Journal Article: "World Internet Conference and China’s Promotion of Cyber Sovereignty" (<span class="venue">ELTE Law Journal</span>, 2024).</li>
-        <li><span class="status-tag">Presentations</span> Findings presented at premier global venues, including <strong>EISA</strong> (2023-2025), <strong>APSA</strong> (2024, 2025), <strong>IPSA</strong> (2025), and <strong>ECPR</strong> (2025).</li>
+        <li><span class="status-tag">Presentations</span> Findings presented at premier global venues, including <strong>EISA</strong> (2023-2026), <strong>APSA</strong> (2024, 2025), <strong>IPSA</strong> (2025), and <strong>ECPR</strong> (2025).</li>
     </ul>
 </div>
 
