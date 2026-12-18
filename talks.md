@@ -113,79 +113,27 @@ layout: null
 
 
 <h2>Conference Presentations</h2>
-<ul class="talk-list">
-    <li class="talk-item">
-        <span class="talk-date">Dec 2025</span>
-        <span class="talk-title">"Sino-Russian Strategic Complimentarity in Global Cyber Governance."</span> <span class="talk-venue">SplinterCon</span>, <span class="talk-location">Paris, France</span>.
+<p style="font-size: 0.92em; color: #555; margin-bottom: 20px;">
+    Selected conference presentations grouped by research theme (2020–2026). For individual paper titles and full details, please see my <a href="cv.pdf" target="_blank">CV</a>.
+</p>
+
+<ul class="talk-list" style="line-height: 1.8;">
+    <li style="margin-bottom: 12px;">
+        <strong>Sino-Russian Cyber Alignment &amp; the Global South:</strong>
+        EISA (2024, 2025, 2026) &middot; SplinterCon (2025) &middot; APSA (2024, 2025) &middot; ECPR (2025) &middot; IPSA (2025) &middot; OSCE Academy Security Conference (2024) &middot; Eurasian Research Conference (2023)
     </li>
-    <li class="talk-item">
-        <span class="talk-date">Sep 2025</span>
-        <span class="talk-title">"Sino-Russian Alignment on Cyber Sovereignty."</span> <span class="talk-venue">American Political Science Association (APSA) Annual Meeting</span>, <span class="talk-location">Vancouver, Canada</span>.
+    <li style="margin-bottom: 12px;">
+        <strong>China–EU Digital Sovereignty Comparison:</strong>
+        ECPR (2025) &middot; COMPTEXT (2025) &middot; GigaNet (2025)
     </li>
-    <li class="talk-item">
-        <span class="talk-date">Aug 2025</span>
-        <span class="talk-title">"Sino-Russian Alignment on Cyber Sovereignty"</span> & <span class="talk-title">"Comparing Digital Sovereignty Discourses: China and the EU."</span> <span class="talk-venue">ECPR General Conference</span>, <span class="talk-location">Thessaloniki, Greece</span>.
+    <li style="margin-bottom: 12px;">
+        <strong>Digital Sovereignty in the Internet Governance Forum (IGF):</strong>
+        GigaNet (2026) &middot; PRIN Research Retreat, Padova (2025)
     </li>
-    <li class="talk-item">
-        <span class="talk-date">Aug 2025</span>
-        <span class="talk-title">"Sino-Russian Alignment on Cyber Sovereignty."</span> <span class="talk-venue">18th Pan-European Conference on International Relations (EISA)</span>, <span class="talk-location">Thessaloniki, Greece</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Jul 2025</span>
-        <span class="talk-title">"Sino-Russian Alignment on Cyber Sovereignty."</span> <span class="talk-venue">International Political Science Association (IPSA) World Congress</span>, <span class="talk-location">Seoul, South Korea</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Apr 2025</span>
-        <span class="talk-title">"Framing Digital Sovereignty: A Comparative Study of China and EU."</span> <span class="talk-venue">7th Annual COMPTEXT Conference</span>, <span class="talk-location">Vienna, Austria</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Mar 2025</span>
-        <span class="talk-title">"Digital Sovereignty in the IGF Discourse."</span> <span class="talk-venue">PRIN Research Retreat, University of Padova</span>, <span class="talk-location">Italy</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Feb 2025</span>
-        <span class="talk-title">"A Comparative Study of China and EU’s Digital Sovereignty."</span> <span class="talk-venue">GigaNet Annual Symposium</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Dec 2024</span>
-        <span class="talk-title">"Sino-Russian Cybersecurity Cooperation and Implications for the Digital Silk Road."</span> <span class="talk-venue">Security Conference, OSCE Academy</span>, <span class="talk-location">Bishkek, Kyrgyzstan</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Nov 2024</span>
-        <span class="talk-title">"Unpacking the US-China Cyber Sovereignty Contestation through the World Internet Conference."</span> <span class="talk-venue">PRIN Project on Digital Sovereignty Workshop, University of Salerno</span>, <span class="talk-location">Italy</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Sep 2024</span>
-        <span class="tag-role">iPoster</span> <span class="talk-title">"A Comparative Study of China and Russia’s Cyber Sovereignty."</span> <span class="talk-venue">American Political Science Association (APSA) Annual Meeting</span>, <span class="talk-location">Philadelphia, USA</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Aug 2024</span>
-        <span class="talk-title">"An Exploration of China and Russia’s Alignment in the Promotion of Cyber Sovereignty: A Case Study of the UN Cybercrime Convention."</span> <span class="talk-venue">17th Pan-European Conference on International Relations (EISA)</span>, <span class="talk-location">Lille, France</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">May 2024</span>
-        <span class="talk-title">"World Internet Conference and China’s Promotion of Cyber Sovereignty."</span> <span class="talk-venue">6th Annual COMPTEXT Conference, Vrije Universiteit Amsterdam</span>, <span class="talk-location">Netherlands</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Mar 2024</span>
-        <span class="talk-title">"World Internet Conference and China’s Promotion of ‘Cyber Sovereignty’."</span> <span class="talk-venue">Internet Fragmentation and Censorship Symposium, ELTE</span>, <span class="talk-location">Budapest, Hungary</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Dec 2023</span>
-        <span class="talk-title">"A Comparative Study of China and Russia’s Cyber Sovereignty."</span> <span class="talk-venue">5th Eurasian Research on Modern China and Eurasia Conference</span>, <span class="talk-location">Yerevan, Armenia</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Sep 2023</span>
-        <span class="talk-title">"Unpacking the US-China Cyber Norm Contestation through the World Internet Conference Lens."</span> <span class="talk-venue">16th Pan-European Conference on International Relations (EISA)</span>, <span class="talk-location">Potsdam, Germany</span>.
-    </li>
-    <li class="talk-item">
-        <span class="talk-date">Sep 2020</span>
-        <span class="talk-title">"China’s ‘Internet Sovereignty’ Agenda: Discourse and Practices."</span> <span class="talk-venue">Symposium on Borders, Bordering, and Sovereignty in Digital Space, Royal Geographical Society Annual Conference</span> (Virtual).
+    <li style="margin-bottom: 12px;">
+        <strong>World Internet Conference &amp; Cyber Norm Contestation:</strong>
+        PRIN Workshop, Salerno (2024) &middot; COMPTEXT (2024) &middot; ELTE Symposium, Budapest (2024) &middot; EISA (2023) &middot; Royal Geographical Society (2020)
     </li>
 </ul>
-
-<p style="margin-top: 60px; color: #999; font-size: 0.8em; text-align: center; border-top: 1px solid #eee; padding-top: 20px;">
-    &copy; 2026 Grace X. Yang. Last Updated: March 2026.
-</p>
 
 </body>
