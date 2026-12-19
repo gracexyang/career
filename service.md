@@ -53,14 +53,6 @@ layout: null
 <h2>Academic Service &amp; Leadership</h2>
 <ul class="dense-list">
     <li>
-        <span class="date-right">Aug 2026</span>
-        <span class="role-title">Keynote Speaker</span>, 20th Anniversary of the European Summer School on Internet Governance (EuroSSIG).
-    </li>
-    <li>
-        <span class="date-right">Apr 2026</span>
-        <span class="role-title">Guest Lecturer</span>, "The Geopolitics of Digital Sovereignty", School on Internet Governance (SWING), United Nations University (UNU-CRIS), Bruges, Belgium.
-    </li>
-    <li>
         <span class="date-right">2025 – Present</span>
         <span class="role-title">Invited Peer Reviewer</span>, <em>Journal of Current Chinese Affairs</em> (SAGE).
     </li>
