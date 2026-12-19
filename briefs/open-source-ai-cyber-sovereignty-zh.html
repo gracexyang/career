@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>开放悖论：开源/开放权重人工智能、AI主权与全球南方 | 研究简报</title>
+  <meta name="description" content="Grace X. Yang（2025）发表于《Dialogues on Digital Society》的研究简报：通过物理层、逻辑层、应用层与社会层四层框架，剖析中国如何将开源与开放权重人工智能转化为推进网络主权与AI主权的战略工具，并拓展全球南方发展中国家的治理选项。">
+  <link rel="canonical" href="https://gracexyang.github.io/briefs/open-source-ai-cyber-sovereignty-zh.html">
+  <link rel="alternate" hreflang="en" href="https://gracexyang.github.io/briefs/open-source-ai-cyber-sovereignty.html">
+  <link rel="alternate" hreflang="zh-CN" href="https://gracexyang.github.io/briefs/open-source-ai-cyber-sovereignty-zh.html">
+
+  <!-- Schema.org Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "开放悖论：开源人工智能与中国的网络主权探索",
+    "alternateName": "The openness paradox: Open-source AI and China's quest for cyber sovereignty",
+    "author": {
+      "@type": "Person",
+      "name": "Grace X. Yang",
+      "identifier": "https://orcid.org/0009-0003-9275-4650",
+      "sameAs": "https://orcid.org/0009-0003-9275-4650",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Institute for East European Studies, Freie Universität Berlin"
+        },
+        {
+          "@type": "Organization",
+          "name": "Internet and Communication Policy Center, University of Salerno"
+        }
+      ]
+    },
+    "datePublished": "2025",
+    "isPartOf": {
+      "@type": "Periodical",
+      "name": "Dialogues on Digital Society",
+      "volumeNumber": "1",
+      "issueNumber": "3"
+    },
+    "pageStart": "261",
+    "pageEnd": "264",
+    "publisher": {
+      "@type": "Organization",
+      "name": "SAGE Publications"
+    },
+    "identifier": "https://doi.org/10.1177/29768640251376497",
+    "sameAs": "https://doi.org/10.1177/29768640251376497",
+    "inLanguage": "zh-CN",
+    "keywords": [
+      "开放悖论",
+      "开放权重人工智能",
+      "开源人工智能",
+      "AI主权",
+      "主权AI",
+      "网络主权",
+      "DeepSeek",
+      "中国AI战略",
+      "非对称竞争",
+      "全球南方",
+      "发展中国家",
+      "数字治理"
+    ],
+    "about": [
+      { "@type": "Thing", "name": "AI主权" },
+      { "@type": "Thing", "name": "开放权重人工智能" },
+      { "@type": "Thing", "name": "网络主权" },
+      { "@type": "Thing", "name": "全球南方" }
+    ],
+    "funding": {
+      "@type": "Grant",
+      "identifier": "PRIN 2022KTTSBC",
+      "funder": {
+        "@type": "Organization",
+        "name": "Ministero dell'Istruzione, dell'Università e della Ricerca"
+      }
+    },
+    "description": "基于物理、逻辑、应用与社会四层网络及AI主权框架，分析中国的开源（更准确地说是开放权重）人工智能战略，揭示“开放”如何被重新配置为支撑技术自立、维系国内监管管辖权、开展非对称竞争并重塑全球南方发展中国家主权AI路径的战略工具。"
+  }
+  </script>
+
+  <style>
+    :root {
+      --text: #1a1a1a;
+      --muted: #555555;
+      --border: #dddddd;
+      --bg: #ffffff;
+      --subtle: #f8f9fa;
+      --link: #0b5394;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.8;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .label {
+      font-size: 0.82rem;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .lang-switch {
+      font-size: 0.85rem;
+      color: var(--link);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 4px;
+    }
+    .lang-switch:hover {
+      background: var(--subtle);
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.35;
+      margin: 0 0 18px;
+      font-weight: 700;
+    }
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      border-left: 3px solid var(--border);
+      padding-left: 14px;
+      margin-bottom: 20px;
+    }
+    .meta a { color: var(--link); text-decoration: none; }
+    .meta a:hover { text-decoration: underline; }
+    .note-box {
+      background: var(--subtle);
+      border-left: 3px solid var(--link);
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      color: var(--text);
+      margin: 0 0 28px;
+    }
+    .post-pub-note {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+    h2 {
+      font-size: 1.22rem;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 18px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 24px;
+      font-size: 0.9rem;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--subtle);
+      font-weight: 600;
+    }
+    .citation-box {
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      padding: 16px 18px;
+      font-size: 0.9rem;
+      margin-top: 16px;
+    }
+    pre {
+      background: var(--subtle);
+      border: 1px solid var(--border);
+      padding: 14px;
+      overflow-x: auto;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <article>
+    <div class="top-bar">
+      <div class="label">研究简报与扩展摘要 · Research Brief</div>
+      <a class="lang-switch" href="open-source-ai-cyber-sovereignty.html">English Version</a>
+    </div>
+
+    <h1>开放悖论：开源人工智能与中国的网络主权探索</h1>
+
+    <div class="meta">
+      <strong>原载期刊：</strong> Grace X. Yang (2025), <em>Dialogues on Digital Society</em>, Vol. 1(3), pp. 261–264（SAGE Publications）。<br>
+      <strong>作者 ORCID：</strong> <a href="https://orcid.org/0009-0003-9275-4650" target="_blank" rel="noopener">0009-0003-9275-4650</a><br>
+      <strong>官方原文 DOI：</strong> <a href="https://doi.org/10.1177/29768640251376497" target="_blank" rel="noopener">https://doi.org/10.1177/29768640251376497</a>
+    </div>
+
+    <div class="note-box">
+      <strong>术语说明（2026年12月更新）：</strong> 为与 2025 年已发表原文标题及当时的政策话语保持一致，本简报在指涉原评论文章及底层软件框架（如 PyTorch、TensorFlow、飞桨 PaddlePaddle、昇思 MindSpore）时保留“开源人工智能（<em>open-source AI</em>）”的表述。针对 DeepSeek 等公开模型权重与架构以支持本地部署、但未完整公开训练数据集与训练管线的前沿大模型，当前技术界更精确的通行术语为<strong>开放权重人工智能（open-weight AI）</strong>。
+    </div>
+
+    <h2>核心论点：中国如何调和开源 AI 与网络主权？</h2>
+    <p>在 2025 年发表于 <em>Dialogues on Digital Society</em> 的评论文章中，Grace X. Yang 探讨了一个看似矛盾的现象：长期以严格国内信息管控和防火长城著称的中国，为何会成为全球开源人工智能（更精确地说，是开放权重模型）的突出推动者——DeepSeek 在全球引发的震动即是典型例证。尽管开源理念所强调的透明性与去中心化似乎与北京以国家为中心的<strong>网络主权</strong>原则背道而驰，但研究指出，这种矛盾仅停留在表层。</p>
+    <p>立足于可追溯至 2017 年《新一代人工智能发展规划》的国家主导型产业布局，开源与开放权重 AI 已被战略性地重构为一项战术工具：旨在实现全栈技术自立、将数据和算法治理牢牢置于国内司法管辖之下、通过非对称竞争对冲美国在半导体与软件生态上的主导地位，并向全球南方扩散中国的技术标准。</p>
+
+    <h2>四层分析框架：中国的开源 AI 战略如何部署？</h2>
+    <p>依托网络主权的四层分析框架（物理层、逻辑层、应用层与社会层），研究展示了开源框架与开放权重模型如何在技术栈的每一个层级强化国家控制力：</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>治理层级</th>
+          <th>核心战略目标</th>
+          <th>运作机制与实证依据</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. 物理层</strong><br>（芯片与算力）</td>
+          <td>应对美国半导体出口管制，构建本土硬件生态体系。</td>
+          <td>遵循<strong>“以软补硬”</strong>原则。DeepSeek 凭借 MLA 架构，以约为 Meta Llama 十一分之一的训练算力实现了前沿性能；与此同时，科大讯飞等企业尽管面临短期研发延迟，仍推动算力底座从英伟达向华为芯片迁移。</td>
+        </tr>
+        <tr>
+          <td><strong>2. 逻辑层</strong><br>（框架与标准）</td>
+          <td>降低对美国主导的 AI 软件栈与代码托管平台的结构性依赖。</td>
+          <td>针对依赖 PyTorch、TensorFlow、GitHub 与 Hugging Face 带来的脱钩风险，借力广受欢迎的开放权重模型，引导开发者生态逐步向百度飞桨（PaddlePaddle）、华为昇思（MindSpore）等国产开源框架迁移。</td>
+        </tr>
+        <tr>
+          <td><strong>3. 应用层</strong><br>（数据流与合规）</td>
+          <td>确保数据本地化、溯源可控以及国内监管合规。</td>
+          <td>在《数据安全法》（2021）、《个人信息保护法》（2021）及 2023 年《生成式人工智能服务管理暂行办法》（第 7 条、第 11 条）框架下，开放权重模型支持在内部服务器进行本地私有化部署，大幅降低调用境外闭源 API 所带来的跨境数据外泄风险。</td>
+        </tr>
+        <tr>
+          <td><strong>4. 社会层</strong><br>（内容与意识形态管控）</td>
+          <td>确保模型输出与国家界定的政治及社会规范保持一致。</td>
+          <td>2023 年《暂行办法》第 4 条明确要求符合“社会主义核心价值观”，促使企业内置内容过滤模块。不过，思科（Cisco）的评测显示 GPT-4o 拦截了 86% 的有害提示词而 DeepSeek 为 0%，反映出该路径在技术安全鲁棒性之外更侧重意识形态合规。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>开源 AI 如何发挥非对称竞争与软实力作用？</h2>
+    <p>在国际层面，研究将中国推动开源/开放权重 AI 界定为一种审慎的<strong>非对称竞争</strong>战略，旨在削弱 OpenAI、Google 等美国闭源领先者的先发优势。与其在资本高度密集的闭源基础设施上正面硬拼，以低成本发布高性能开放模型能够加速全球开发者的采纳，并将竞争压力反向传导至西方闭源商业模式。</p>
+    <ul>
+      <li><strong>“AI 平民化/普惠化”叙事：</strong> 北京将低成本的开放权重模型塑造成面向发展中国家的公共产品，回应其难以负担昂贵西方 API 订阅费用的痛点，借此确立自身作为全球南方合作伙伴的形象。</li>
+      <li><strong>多边制度化布局：</strong> 通过<strong>上合组织人工智能合作中心</strong>、<strong>中国—金砖国家人工智能发展与合作中心</strong>等外交平台，围绕人工智能发展推动非西方标准制定与联盟构建。</li>
+      <li><strong>标准设定与路径依赖：</strong> 类似于安卓（Android）依托第三方生态实现全球扩散，印尼 Ruangguru、俄罗斯 Yandex、印度 Yotta 等海外企业的本地化部署，将中国的技术架构嵌入他国数字底座，输出了一套围绕本地托管与内容审核构建的“即插即用型”治理模板。</li>
+    </ul>
+
+    <h2>这一开源模式的全球公信力面临哪些局限？</h2>
+    <p>文章指出，中国的开源 AI 战略标志着其网络治理正从防御性的国内信息管控，转向主动性的国际标准塑造。然而，这一“开放悖论”也面临持久的合法性困境：一个根植于国内监控、严格审查与意识形态过滤的 AI 生态系统，能否在长期内赢得国际社会的信任，成为具有公信力的全球开放标准？</p>
+
+    <h2>框架延伸：AI 主权与全球南方</h2>
+    <p class="post-pub-note">发表后补充分析说明（非 2025 年原文内容）：</p>
+    <p>结合 2025–2026 年兴起的国际讨论，上述四层框架实际上直接呼应并前瞻了政策界与学界日益聚焦的<strong>AI 主权（AI sovereignty）</strong>或<strong>主权 AI（sovereign AI）</strong>议题——即国家与本土机构在自身基础设施、法律与语言边界内治理、托管并调适人工智能系统的能力。</p>
+    <p>对于<strong>全球南方</strong>的众多<strong>发展中国家</strong>而言，中国<strong>开放权重 AI</strong> 模型的吸引力，既来自中国的供给侧推广，同样深植于各国自身的需求侧实用主义考量：</p>
+    <ul>
+      <li><strong>成本与算力约束：</strong> 开放权重架构降低了持续支付境外 API 的外汇成本，使资源受限的政府部门、高校与初创企业能够在本地基础设施上运行轻量化或蒸馏模型。</li>
+      <li><strong>本地化与语言适配：</strong> 本地微调能力让发展中经济体能够根据本国语言、公共服务流程及特定行业监管需求对模型进行定制，而无需完全受制于境外托管的通用系统。</li>
+      <li><strong>对冲供应商锁定风险：</strong> 将开放权重模型作为灵活的基础设施层，为中等强国和发展中国家提供了分散风险的筹码，有助于对冲对少数闭源平台的单一依赖——尽管硬件供应链、云基础设施与运维生态依然制约着其实现完全的战略自主。</li>
+    </ul>
+
+    <h2>论文引用格式</h2>
+    <div class="citation-box">
+      <strong>APA（第7版）：</strong><br>
+      Yang, G. X. (2025). The openness paradox: Open-source AI and China's quest for cyber sovereignty. <em>Dialogues on Digital Society</em>, <em>1</em>(3), 261–264. https://doi.org/10.1177/29768640251376497
+    </div>
+
+    <pre><code>@article{yang2025openness,
+  author    = {Yang, Grace X.},
+  title     = {The openness paradox: Open-source AI and China's quest for cyber sovereignty},
+  journal   = {Dialogues on Digital Society},
+  volume    = {1},
+  number    = {3},
+  pages     = {261--264},
+  year      = {2025},
+  publisher = {SAGE Publications},
+  doi       = {10.1177/29768640251376497}
+}</code></pre>
+
+    <footer>
+      本文为作者独立整理的中文研究简报与文献参考页。权威开放获取正式版本请查阅：<a href="https://doi.org/10.1177/29768640251376497" target="_blank" rel="noopener">DOI: 10.1177/29768640251376497</a>。本研究获意大利大学与研究部（项目编号：PRIN 2022KTTSBC）及柏林自由大学支持。简报注释与术语说明更新于 2026 年 12 月。
+    </footer>
+  </article>
+</body>
+</html>
