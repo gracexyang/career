@@ -1,8 +1,11 @@
 ---
 layout: null
 ---
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Publications | Grace X. Yang</title>
     <style>
         /* 采用极简高密度字体设置 */
@@ -23,6 +26,11 @@ layout: null
         .pub-item { margin-bottom: 20px; font-size: 0.95em; color: #222; padding-left: 20px; text-indent: -20px; }
         .pub-item strong { color: #111; }
         .venue { font-style: italic; }
+
+        /* 链接样式：区分原文与研究简报，保持视觉清爽 */
+        .pub-link { font-size: 0.85em; font-weight: 600; margin-left: 5px; white-space: nowrap; }
+        .brief-link { font-size: 0.85em; font-weight: 500; color: #555; margin-left: 5px; white-space: nowrap; }
+        .brief-link:hover { color: #0056b3; }
         
         /* 状态标签 */
         .status-tag { display: inline-block; background-color: #f1f8ff; padding: 2px 6px; border-radius: 3px; font-weight: 600; color: #0056b3; font-size: 0.8em; margin-right: 8px; text-transform: uppercase; text-indent: 0; }
@@ -42,44 +50,52 @@ layout: null
     <a href="research.html">Research</a>
     <a href="publications.html">Publications</a>
     <a href="talks.html">Talks</a>
-    <a href="service.html">Service & Exp</a>
+    <a href="service.html">Service &amp; Exp</a>
 </div>
 
 <h1>Publications</h1>
 
-<h2>Peer-Reviewed Articles & Book Chapters</h2>
+<h2>Peer-Reviewed Articles &amp; Book Chapters</h2>
 <ul class="pub-list">
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2026). "Foundational vs. Functional: Competing Logics of Digital Sovereignty in China and European Union." in <span class="venue">International Affairs</span>. Oxford University Press. 
-        <a href="https://academic.oup.com/ia/article/102/6/2149/9015871" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+        <a class="pub-link" href="https://academic.oup.com/ia/article/102/6/2149/9015871" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="brief-link" href="briefs/foundational-vs-functional-digital-sovereignty.html">[Research Brief]</a>
+        <a class="brief-link" href="briefs/foundational-vs-functional-digital-sovereignty-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2026). "Geopolitics, Knowledge Production, and the Chilling Effect." In <span class="venue">Legal and Ethical Issues of Chilling Effect</span>. Springer Nature Switzerland. 
-        <a href="https://drive.google.com/file/d/1Uk_Q2bMm_xWov8t7Gk0BsK8cO0NNiR_I/view?usp=drive_link" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+        <a class="pub-link" href="https://drive.google.com/file/d/1Uk_Q2bMm_xWov8t7Gk0BsK8cO0NNiR_I/view?usp=drive_link" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="brief-link" href="briefs/chilling-effect-russia-ukraine.html">[Research Brief]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "The Openness Paradox: Open-source AI and China's Quest for Cyber Sovereignty." <span class="venue">Dialogues on Digital Society</span>. 
-        <a href="https://journals.sagepub.com/doi/epub/10.1177/29768640251376497" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+        <a class="pub-link" href="https://journals.sagepub.com/doi/epub/10.1177/29768640251376497" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="brief-link" href="briefs/open-source-ai-cyber-sovereignty.html">[Research Brief]</a>
+        <a class="brief-link" href="briefs/open-source-ai-cyber-sovereignty-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2025). "Sino-Russian Cybersecurity Cooperation in a Multipolar World Order." In <span class="venue">Routledge Handbook of China's Belt and Road Initiative in Eurasia</span>. Routledge. 
-        <a href="https://drive.google.com/file/d/1-CB2tLSXgwcALd-Wv9nHPUz_TvcWgSa2/view?usp=drive_link" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+        <a class="pub-link" href="https://drive.google.com/file/d/1-CB2tLSXgwcALd-Wv9nHPUz_TvcWgSa2/view?usp=drive_link" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="brief-link" href="briefs/sino-russian-digital-silk-road.html">[Research Brief]</a>
+        <a class="brief-link" href="briefs/sino-russian-digital-silk-road-zh.html">[中文简报]</a>
     </li>
     <li class="pub-item">
         <span class="status-tag">Published</span>
         <strong>Yang, G. X.</strong> (2024). "World Internet Conference and China’s Promotion of Cyber Sovereignty." <span class="venue">ELTE Law Journal</span>. 
-        <a href="https://ojs.elte.hu/eltelj/article/view/9896/8247" target="_blank" style="font-size: 0.85em; font-weight: 600; margin-left: 5px;">[Full Text]</a>
+        <a class="pub-link" href="https://ojs.elte.hu/eltelj/article/view/9896/8247" target="_blank" rel="noopener">[Full Text]</a>
+        <a class="brief-link" href="briefs/world-internet-conference-cyber-sovereignty.html">[Research Brief]</a>
+        <a class="brief-link" href="briefs/world-internet-conference-cyber-sovereignty-zh.html">[中文简报]</a>
     </li>
 </ul>
 
-
-
 <p style="margin-top: 60px; color: #999; font-size: 0.8em; text-align: center; border-top: 1px solid #eee; padding-top: 20px;">
-    &copy; 2026 Grace X. Yang. Last Updated: March 2026.
+    &copy; 2026 Grace X. Yang. Last Updated: December 2026.
 </p>
 
 </body>
+</html>
